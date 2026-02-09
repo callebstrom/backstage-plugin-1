@@ -2,7 +2,13 @@
   "name": "@parseable/backstage-plugin-logstream",
   "version": "0.2.0",
   "description": "Backstage plugin for integrating with Parseable log streams",
-  "keywords": ["backstage", "plugin", "parseable", "logs", "monitoring"],
+  "keywords": [
+    "backstage",
+    "plugin",
+    "parseable",
+    "logs",
+    "monitoring"
+  ],
   "author": "Parseable",
   "homepage": "https://parseable.com",
   "repository": {
